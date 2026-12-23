@@ -8,7 +8,7 @@ authors = [
 ]
 requires-python = ">=3.15"
 dependencies = [
-    "nonebot-adapter-qq>=1.7.4",
+    "nonebot-adapter-qq>=1.7.4,<1.8",
     "nonebot2>=2.5.0",
 ]
 license = 'MIT'
