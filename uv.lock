@@ -207,7 +207,7 @@ wheels = [
 
 [[package]]
 name = "nonebot-adapter-qq-managed"
-version = "0.1.0"
+version = "1.0"
 source = { editable = "." }
 dependencies = [
     { name = "nonebot-adapter-qq" },
@@ -216,7 +216,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "nonebot-adapter-qq", specifier = ">=1.7.4" },
+    { name = "nonebot-adapter-qq", specifier = ">=1.7.4,<1.8" },
     { name = "nonebot2", specifier = ">=2.5.0" },
 ]
 
