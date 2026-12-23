@@ -1,6 +1,6 @@
 [project]
 name = "nonebot-adapter-qq-managed"
-version = "1.0"
+version = "1.0.1"
 description = "给nonebot的qq机器人适配器增加动态注册/注销机器人功能"
 readme = "README.md"
 authors = [
