@@ -1,0 +1,24 @@
+[project]
+name = "nonebot-adapter-qq-managed"
+version = "0.1.0"
+description = "给nonebot的qq机器人适配器增加动态注册/注销机器人功能"
+readme = "README.md"
+authors = [
+    { name = "Bail", email = "2915289604@qq.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "nonebot-adapter-qq>=1.7.4",
+    "nonebot2>=2.5.0",
+]
+license = 'MIT'
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+# 指定实际包含的包目录（支持命名空间包路径）
+module-name = "nonebot.adapters.qq.managed" 
+# 关闭对 __init__.py 的强制要求，因为 nonebot 和 adapters 目录通常没有该文件
+module-root = "src" 
