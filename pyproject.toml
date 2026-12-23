@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "Bail", email = "2915289604@qq.com" }
 ]
-requires-python = ">=3.15"
+requires-python = ">=3.10"
 dependencies = [
     "nonebot-adapter-qq>=1.7.4,<1.8",
     "nonebot2>=2.5.0",
